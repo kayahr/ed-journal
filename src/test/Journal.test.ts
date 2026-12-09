@@ -273,7 +273,7 @@ describe("Journal", () => {
     });
 
     it("automatically reads ID values as bigint if needed", async () => {
-        const journal = await Journal.open({ directory: "src/test/data/events/bigint" });
+        await using journal = await Journal.open({ directory: "src/test/data/events/bigint" });
 
         // First event needs bigint in CarrierID
         let event = await journal.next();

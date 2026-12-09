@@ -59,7 +59,7 @@ const journalFileRegExp = /^Journal\.\d{12}|\d{4}-\d{2}-\d{2}T\d{6}\.\d{2}\.log$
 /**
  * Checks if given filename is a journal file.
  *
- * @param The filename to check.
+ * @param filename - The filename to check.
  * @returns True if filename is a journal file, false it not.
  */
 function isJournalFile(filename: string): boolean {
